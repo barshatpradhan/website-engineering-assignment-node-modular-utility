@@ -1,0 +1,16 @@
+{
+  "name": "node-modular-utility",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+   "type": "module",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "start": "node  index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Barshat",
+  "license": "ISC"
+}
